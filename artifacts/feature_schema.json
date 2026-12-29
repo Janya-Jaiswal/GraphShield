@@ -1,0 +1,188 @@
+{
+  "feature_cols": [
+    "step",
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "orig_balance_diff",
+    "orig_balance_error",
+    "dest_balance_diff",
+    "dest_balance_error",
+    "amount_to_orig_balance_ratio",
+    "amount_to_dest_balance_ratio",
+    "is_orig_emptied",
+    "log_amount",
+    "hour_of_day",
+    "is_dest_merchant",
+    "type_CASH_IN",
+    "type_CASH_OUT",
+    "type_DEBIT",
+    "type_PAYMENT",
+    "type_TRANSFER"
+  ],
+  "num_features": 21,
+  "identifier_cols": [
+    "nameOrig",
+    "nameDest",
+    "type",
+    "isFlaggedFraud"
+  ],
+  "src_account_col": "nameOrig",
+  "dst_account_col": "nameDest",
+  "label_col": "isFraud",
+  "label_mapping": {
+    "0": "Legitimate",
+    "1": "Fraudulent"
+  },
+  "feature_stats": {
+    "step": {
+      "min": 1.0,
+      "max": 743.0,
+      "median": 239.0,
+      "mean": 243.38754272460938,
+      "std": 141.8642578125
+    },
+    "amount": {
+      "min": 0.0,
+      "max": 92445520.0,
+      "median": 74822.8125,
+      "mean": 179939.734375,
+      "std": 593985.875
+    },
+    "oldbalanceOrg": {
+      "min": 0.0,
+      "max": 59585040.0,
+      "median": 14235.0,
+      "mean": 834757.3125,
+      "std": 2850059.5
+    },
+    "newbalanceOrig": {
+      "min": 0.0,
+      "max": 49585040.0,
+      "median": 0.0,
+      "mean": 855975.625,
+      "std": 2881614.5
+    },
+    "oldbalanceDest": {
+      "min": 0.0,
+      "max": 356015904.0,
+      "median": 132887.90625,
+      "mean": 1100703.75,
+      "std": 3368632.75
+    },
+    "newbalanceDest": {
+      "min": 0.0,
+      "max": 356179264.0,
+      "median": 214938.28125,
+      "mean": 1225085.125,
+      "std": 3621977.0
+    },
+    "orig_balance_diff": {
+      "min": -1915268.0,
+      "max": 10000002.0,
+      "median": 0.0,
+      "mean": -21218.353515625,
+      "std": 145738.734375
+    },
+    "orig_balance_error": {
+      "min": -2.0,
+      "max": 92445520.0,
+      "median": 68607.28125,
+      "mean": 201158.078125,
+      "std": 600259.875
+    },
+    "dest_balance_diff": {
+      "min": -9681485.0,
+      "max": 105687840.0,
+      "median": 0.0,
+      "mean": 124381.3515625,
+      "std": 806364.5
+    },
+    "dest_balance_error": {
+      "min": -75885720.0,
+      "max": 10000000.0,
+      "median": 3502.77490234375,
+      "mean": 55558.375,
+      "std": 440788.40625
+    },
+    "amount_to_orig_balance_ratio": {
+      "min": 0.0,
+      "max": 92445520.0,
+      "median": 6.442865789357782,
+      "mean": 70693.14711073565,
+      "std": 505327.07390299405
+    },
+    "amount_to_dest_balance_ratio": {
+      "min": 0.0,
+      "max": 60965276.0,
+      "median": 0.9173628224644558,
+      "mean": 27926.900074831836,
+      "std": 190303.42816799515
+    },
+    "is_orig_emptied": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.23904483020305634,
+      "std": 0.42984485626220703
+    },
+    "log_amount": {
+      "min": 0.0,
+      "max": 18.342130661010742,
+      "median": 11.222890853881836,
+      "mean": 10.84053897857666,
+      "std": 1.8129724264144897
+    },
+    "hour_of_day": {
+      "min": 0.0,
+      "max": 23.0,
+      "median": 16.0,
+      "mean": 15.32249641418457,
+      "std": 4.313671588897705
+    },
+    "is_dest_merchant": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.33817043900489807,
+      "std": 0.4779985845088959
+    },
+    "type_CASH_IN": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.21997901797294617,
+      "std": 0.4226764142513275
+    },
+    "type_CASH_OUT": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.3515905737876892,
+      "std": 0.48012775182724
+    },
+    "type_DEBIT": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.006502038333564997,
+      "std": 0.08011206984519958
+    },
+    "type_PAYMENT": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.33817043900489807,
+      "std": 0.4779985845088959
+    },
+    "type_TRANSFER": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.08375795185565948,
+      "std": 0.270491361618042
+    }
+  }
+}
